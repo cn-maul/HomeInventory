@@ -1,0 +1,21 @@
+# 敏感：签名密钥与口令，绝不提交
+keys/
+*.jks
+*.keystore
+*.keystore-password.txt
+
+# QwenWork 工作缓存
+.workbuddy/
+
+# Android / Gradle 构建产物
+.gradle/
+build/
+*/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab

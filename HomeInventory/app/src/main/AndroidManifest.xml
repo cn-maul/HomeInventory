@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 离线单机应用：不申请联网、定位等任何权限 -->
+
+    <application
+        android:name=".InventoryApp"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.HomeInventory">
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.DetailActivity"
+            android:exported="false"
+            android:label="@string/detail_title"
+            android:parentActivityName=".ui.MainActivity" />
+
+        <activity
+            android:name=".ui.BatchActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.AddItemActivity"
+            android:exported="false"
+            android:label="@string/add_item_title"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.ManageActivity"
+            android:exported="false"
+            android:label="@string/manage_title"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.BackupActivity"
+            android:exported="false"
+            android:label="@string/backup_title" />
+    </application>
+
+</manifest>

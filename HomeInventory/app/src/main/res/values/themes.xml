@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Material 3 基线配色 + 系统动态取色（见 InventoryApp），深浅主题自动切换 -->
+    <style name="Theme.HomeInventory" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">?attr/colorSurface</item>
+    </style>
+
+</resources>

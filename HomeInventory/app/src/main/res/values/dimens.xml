@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="list_bottom_space">96dp</dimen>
+    <dimen name="list_bottom_space_small">24dp</dimen>
+    <dimen name="panel_corner">28dp</dimen>
+    <dimen name="panel_max_height">520dp</dimen>
+</resources>

@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 应用与页面标题 -->
+    <string name="app_name">家庭仓储</string>
+    <string name="title_inventory">库存</string>
+    <string name="detail_title">物品详情</string>
+    <string name="add_item_title">新增物品</string>
+    <string name="edit_item_title">编辑物品</string>
+    <string name="manage_title">物品与分类管理</string>
+
+    <!-- 首页 -->
+    <string name="menu_manage">物品与分类管理</string>
+    <string name="search_hint">搜索物品名称</string>
+    <string name="filter_all">全部</string>
+    <string name="count_plain">共 %1$d 件</string>
+    <string name="zero_count">零库存 %1$d 件</string>
+    <string name="zero_active">仅看零库存 %1$d 件 ×</string>
+    <string name="shopping_title">购物清单</string>
+    <string name="shopping_add">加入待购</string>
+    <string name="shopping_remove">移出待购</string>
+    <string name="shopping_added">已加入购物清单</string>
+    <string name="shopping_removed">已移出购物清单</string>
+    <string name="shopping_empty">购物清单为空</string>
+    <string name="shopping_hint">待购 %1$d 件 · 点物品登记购入</string>
+    <string name="sort_name">按名称</string>
+    <string name="sort_recent">最近操作</string>
+    <string name="quick_plus_1">+1</string>
+    <string name="quick_plus_5">+5</string>
+    <string name="quick_plus_10">+10</string>
+    <string name="theme_title">外观模式</string>
+    <string-array name="theme_choices">
+        <item>跟随系统</item>
+        <item>亮色</item>
+        <item>暗色</item>
+    </string-array>
+    <string name="backup_title">备份与恢复</string>
+    <string name="backup_create">导出完整备份</string>
+    <string name="backup_restore">从备份恢复</string>
+    <string name="backup_never">尚未导出备份</string>
+    <string name="backup_last">上次备份：%1$s</string>
+    <string name="backup_saved">备份已保存</string>
+    <string name="restore_confirm_title">确认恢复</string>
+    <string name="restore_confirm_message">备份包含 %1$d 件物品和 %2$d 条历史记录。恢复后会替换本机当前全部数据。</string>
+    <string name="restore_confirm">替换并恢复</string>
+    <string name="restore_done">已恢复 %1$d 件物品和 %2$d 条历史记录</string>
+    <string name="restore_failed">恢复失败，当前数据未更改</string>
+    <string name="empty_home">还没有物品。点右下角 ＋，选择「购入」或「盘点」，再点「新增物品」建立第一件物品。</string>
+    <string name="fab_add_desc">展开操作</string>
+
+    <!-- 动作 -->
+    <string name="action_purchase">购入</string>
+    <string name="action_consume">消耗</string>
+    <string name="action_count">盘点</string>
+    <string name="action_undo">撤销</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_save">保存</string>
+    <string name="action_confirm">确认</string>
+    <string name="action_edit">编辑</string>
+    <string name="action_delete">删除</string>
+    <string name="action_back">返回</string>
+    <string name="action_clear">清空</string>
+    <string name="action_backspace">退格</string>
+    <string name="action_add_item">新增物品</string>
+
+    <!-- 详情 -->
+    <string name="label_category">分类</string>
+    <string name="label_stock">库存</string>
+    <string name="label_unit">单位</string>
+    <string name="label_location">存放位置</string>
+    <string name="label_purchase_date">购入日期</string>
+    <string name="label_history">历史记录</string>
+    <string name="col_date">日期</string>
+    <string name="col_action">动作</string>
+    <string name="col_delta">变动</string>
+    <string name="col_remain">剩余</string>
+    <string name="value_unfilled">未填写</string>
+    <string name="number_plain">%1$d</string>
+    <string name="no_history">暂无历史记录</string>
+
+    <!-- 批量操作页 -->
+    <string name="batch_hint_count">共 %1$d 件物品</string>
+    <string name="batch_empty_all">还没有物品，点「新增物品」建立第一件。</string>
+    <string name="batch_empty_all_consume">还没有物品，请先在「购入」或「盘点」页新增。</string>
+    <string name="batch_empty_search">没有找到「%1$s」</string>
+    <string name="added_snackbar">已新增「%1$s」%2$d %3$s</string>
+    <string name="panel_current_stock">现有库存 %1$d %2$s</string>
+    <string name="panel_input_purchase">本次购入数量</string>
+    <string name="panel_input_consume">本次消耗数量</string>
+    <string name="panel_input_count">实际剩余数量</string>
+    <string name="panel_input_hint">请输入</string>
+    <string name="panel_date">购入日期：%1$s</string>
+    <string name="panel_date_change">修改</string>
+    <string name="panel_undo_last">撤销最近一次</string>
+    <string name="preview_purchase_empty">输入本次购入数量</string>
+    <string name="preview_consume_empty">输入本次消耗数量</string>
+    <string name="preview_count_empty">输入实际剩余数量，输入 0 表示清零</string>
+    <string name="preview_purchase">现有 %1$d %2$s → 预计 %3$d %4$s</string>
+    <string name="preview_consume">现有 %1$d %2$s → 预计 %3$d %4$s</string>
+    <string name="preview_count">现有 %1$d %2$s → 实际 %3$d %4$s（盘点 %5$s）</string>
+    <string name="preview_count_same">库存无变化，将跳过写入</string>
+
+    <!-- 数字键盘 -->
+    <string name="key_0">0</string>
+    <string name="key_1">1</string>
+    <string name="key_2">2</string>
+    <string name="key_3">3</string>
+    <string name="key_4">4</string>
+    <string name="key_5">5</string>
+    <string name="key_6">6</string>
+    <string name="key_7">7</string>
+    <string name="key_8">8</string>
+    <string name="key_9">9</string>
+
+    <!-- 新增 / 编辑物品 -->
+    <string name="hint_name">名称</string>
+    <string name="hint_unit">单位（如 个、盒、瓶）</string>
+    <string name="hint_location">存放位置（选填）</string>
+    <string name="hint_quantity">家中现有数量</string>
+    <string name="hint_quantity_helper">首次录入家中现有数量，允许 0；历史只写一条「新增」</string>
+    <string name="label_level1">一级分类</string>
+    <string name="label_level2">二级分类</string>
+    <string name="level_food">食蔬</string>
+    <string name="level_daily">日用品</string>
+    <string name="new_category">新建二级分类</string>
+    <string name="new_category_title">新建「%1$s」下的二级分类</string>
+    <string name="rename_category_title">重命名分类</string>
+    <string name="hint_category_name">分类名称</string>
+    <string name="date_pick">选择日期</string>
+    <string name="date_clear">清除</string>
+
+    <!-- 管理页 -->
+    <string name="tab_items">物品资料</string>
+    <string name="tab_categories">分类</string>
+    <string name="add_category">新增</string>
+    <string name="category_item_count">%1$d 件</string>
+    <string name="delete_item_title">删除物品</string>
+    <string name="delete_item_message">删除「%1$s」将同时移除它的全部历史记录，无法恢复。</string>
+    <string name="delete_category_title">删除分类「%1$s」</string>
+    <string name="delete_category_transfer_title">删除「%1$s」：%2$d 件物品需转移</string>
+    <string name="delete_category_no_target">没有可转移的分类，请先新建一个目标分类，再删除这个分类。</string>
+    <string name="delete_category_empty">确定删除分类「%1$s」？</string>
+
+    <!-- 错误提示 -->
+    <string name="unsupported_android">家庭仓储仅支持 Android 15</string>
+    <string name="error_read_failed">库存读取失败，请重新打开应用。若刚换过安装包，请使用最新版本。</string>
+    <string name="empty_filtered">没有符合当前条件的物品</string>
+    <string name="error_required">必填</string>
+    <string name="error_quantity">请输入 0 到 999999999 之间的整数</string>
+    <string name="error_enter_quantity">请输入数量</string>
+    <string name="error_positive">请输入大于 0 的整数</string>
+    <string name="error_overflow">超出可存储范围</string>
+    <string name="error_over_consume">最多可消耗 %1$d %2$s</string>
+    <string name="error_need_category">请选择一级和二级分类，没有就先新建一个</string>
+    <string name="error_save_failed">保存失败，请重试</string>
+    <string name="undo_none">没有可撤销的操作</string>
+
+</resources>
